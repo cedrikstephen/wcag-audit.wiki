@@ -23,7 +23,7 @@ Dit houdt in dat de contrastwaarde tussen de tekst en de achtergrond op sommige 
 _Je kan dit oplossen door andere kleuren gebruiken die wel een hoge contrastwaarde hebben._
 
 ### Goede uitkomsten:<br>
-Ook al hebben we bij het stukje hiervoor de aria labels fout gekeurd, valt het me wel op dat de meeste aria attributes op de juiste manier zijn gebruikt en geschreven.
+Ook al hebben we bij het stukje hiervoor de aria labels fout gekeurd, valt het me wel op dat de meeste aria attributes op de juiste manier zijn gebruikt en geschreven.<br>
 ![image](https://github.com/user-attachments/assets/735519d8-929d-49fb-8534-974c248c56f0)
 ## Handmatige Test
 De Lighthouse test geeft aan dat de volgende punten nog met de hand moeten worden getest:<br>
