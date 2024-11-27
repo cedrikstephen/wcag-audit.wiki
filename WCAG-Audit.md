@@ -29,3 +29,19 @@ Ook al hebben we bij het stukje hiervoor de aria labels fout gekeurd, valt het m
 De Lighthouse test geeft aan dat de volgende punten nog met de hand moeten worden getest:<br>
 ![image](https://github.com/user-attachments/assets/a58669f4-f0fd-457b-9afa-5b5dbbce2bdb)
 
+**Wat betekenen deze punten?**<br>
+**Interactive controls are keyboard focusable:** <br>Het is mogelijk om met je toetenbord naar elementen te springen.<br><br>
+**Interactive elements indicate their purpose and state:** <br>Interactieve elementen geven duidelijk aan wat voor elementen he zijn en waar ze voor staan.<br><br>
+**The page has a logical tab order:** <br>De volgorde van de pagina is semantisch. (eerst h1, daarna h2 etc.)<br><br>
+**Visual order on the page follows DOM order:** <br>De focus volgorde is consistent met de visuele volgorde.<br><br>
+**User focus is not accidentally trapped in a region:** <br>De gebruiker kan vrij navigeren op de website zonder vast te zitten in een pop-up scherm bijvoorbeeld.<br><br>
+**The user's focus is directed to new content added to the page:** <br><br>
+**HTML5 landmark elements are used to improve navigation:** <br>HTML elementen zoals header, main en footer zijn op de juiste manier gebruikt zodat je er makkelijker doorheen kan met een screenreader.<br><br>
+**Offscreen content is hidden from assistive technology:** <br>Dit betekent dat er geen elementen zijn die alleen toegankelijk zijn voor screenreaders.<br><br>
+**Custom controls have associated labels:** <br>Customs controls hebben labels zodat je weet wat de custom control doet.<br><br>
+**Custom controls have ARIA roles:** <br>Custom controls zijn volledig toegankelijk gemaakt voor screenreaders<br><br>
+
+### Keyboard test<br>
+Als ik op de website met mijn keyboard probeer te navigeren, springt hij naar beneden. Hij hoort op dit moment naar de navigatie te gaan. Ik merk ook dat ik niet kan zien waar hij naartoe springt. Dit betekent dat outline:none is gebruikt in de code.<br><br>
+
+### Screenreader test
