@@ -45,3 +45,10 @@ De Lighthouse test geeft aan dat de volgende punten nog met de hand moeten worde
 Als ik op de website met mijn keyboard probeer te navigeren, springt hij naar beneden. Hij hoort op dit moment naar de navigatie te gaan. Ik merk ook dat ik niet kan zien waar hij naartoe springt. Dit betekent dat outline:none is gebruikt in de code.<br><br>
 
 ### Screenreader test
+Ik heb NVDA gebruikt om de screenreader test uit te voeren. De gehele pagina heeft geen koppen waardoor ik de H-knop op mijn toetsenbord niet kan gebruiken. Als ik over afbeeldingen gaat, heeft hij niet aan wat er op de afbeelding staat. Dit betekent dat er geen ALT atribuut is toegevoegd aan de image. Op de pagina staat ook een kaart, op deze kaart kan je in- en uitzoomen. Dit werkt wel volledig met de screenreader. De screenreader geeft ook goed aan wat de in-en uitzoom knoppen doen.
+![Screenshot 2024-12-05 105408](https://github.com/user-attachments/assets/7a2540b8-abeb-4445-820a-e8e1b81b8e9f)
+<br>
+Als we naar deze sectie kijken. Is de tekst verdeeld in verschillende paragrafen waar door de screenreader stopt met lezen in het midden van een zin. Alle informatie wordt daarnaast wel via de DOM voorgelezen en er zijn geen verborgen elementen die alleen de screenreader leest.<br>
+
+### Headings & Landmarks
+Zoals genoemd hierboven, heeft de pagina geen headings. Als de de toets "D" gebruik, om te springen naar de verschillende landmarks. Gebeurd er niks en springt hij nergens naartoe. Dit betekent dat de pagina totaal niet semantisch is geschreven eigenlijk en lastig is om te bedienen met een screenreader.
